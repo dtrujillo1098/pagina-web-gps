@@ -1,14 +1,19 @@
 MERIDIANO GPS
-Landing en español para presentar los localizadores Xexun P02, X05 y X12.
+Landing en español de localización GPS para vehículos, familias, empresas y mascotas. El catálogo con fichas del proveedor abarca los modelos para mascotas Xexun P02, X05 y X12.
 
 Abrir dist/index.html con un navegador. No requiere instalación ni conexión.
 El texto está en dist/index.html, el diseño en dist/estilos.css y el mapa de ejemplo en dist/interacciones.js.
 Las fichas originales están en dist/fichas/. Las fotografías de los modelos se extrajeron de la portada de su propia ficha.
-El mapa muestra un paseo ficticio. La página no recopila ubicación ni se conecta a dispositivos.
+El mapa muestra cuatro recorridos ficticios. La página no recopila ubicación ni se conecta a dispositivos.
 Meridiano GPS es un nombre de trabajo. No se han añadido precios, un formulario de venta ni datos de contacto comerciales.
 
-PORTADA
+IMAGEN DE LA PRIMERA VERSIÓN
 La escena de paseo es ilustrativa y fue generada con la herramienta integrada ImageGen. Se guardó en dist/assets/paseo.webp.
 
 Instrucción original de generación
 Photorealistic-natural. Ultra wide landscape editorial adventure photograph for the hero of a Spanish pet GPS website. A joyful copper-colored Nova Scotia duck tolling retriever with white-tipped chest, realistic expressive eyes and long soft fur, bounding along a wild grassy path in soft morning sunlight, wearing only a plain olive canvas collar. Dog at three-quarter view coming toward the camera, face clearly seen, mouth relaxed, sun rim on fur. Compose dog entirely within rightmost half, face centered around x=76%, y=43%, keep some headroom above ears. Left half is calm dark out-of-focus green woodland and meadow for white typography that will be added by website designer. Hills rolling into hazy distance, grasses with fine seed heads. Premium outdoor field magazine, candid natural anatomy, tactile film, rich olive and forest greens, soft amber with a little atmospheric haze, sophisticated depth, easy to crop vertically. No writing, no logos, no map pins or overlays, no electronics on the collar. Image only.
+
+PORTADA ACTUAL
+La vista del barrio es ilustrativa y fue generada con la herramienta integrada ImageGen. Se guardó en dist/assets/ciudad.webp.
+Instrucción original de generación
+Photorealistic-natural. A panoramic editorial photograph for a location and mobility website, no typography. Semi-aerial oblique view of a leafy Latin American residential neighborhood at warm late-afternoon light. The right two thirds show a broad, gently curving city street with a few ordinary cars driving, pedestrians on sidewalks, a few brick buildings, an urban park and urban hills in the distance. A calm everyday neighborhood, authentic real architecture, sophisticated outdoor editorial photography, natural olive greens with terracotta accents, subtle analog grain, shadows with detail. Frame like a premium atlas cover. Leftmost third dominated by shaded tree canopy, softly receding and dark enough for later white website text. Right half contains most interesting sunlit street and buildings, strong diagonal road as recognizable visual anchor, clean high-contrast lighting, wide 2:1 aspect ratio. No UI, no map graphics, no lettering, no logos, no identifiable faces or readable license plates.
