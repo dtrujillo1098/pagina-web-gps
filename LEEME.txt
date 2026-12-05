@@ -1,0 +1,14 @@
+MERIDIANO GPS
+Landing en español para presentar los localizadores Xexun P02, X05 y X12.
+
+Abrir dist/index.html con un navegador. No requiere instalación ni conexión.
+El texto está en dist/index.html, el diseño en dist/estilos.css y el mapa de ejemplo en dist/interacciones.js.
+Las fichas originales están en dist/fichas/. Las fotografías de los modelos se extrajeron de la portada de su propia ficha.
+El mapa muestra un paseo ficticio. La página no recopila ubicación ni se conecta a dispositivos.
+Meridiano GPS es un nombre de trabajo. No se han añadido precios, un formulario de venta ni datos de contacto comerciales.
+
+PORTADA
+La escena de paseo es ilustrativa y fue generada con la herramienta integrada ImageGen. Se guardó en dist/assets/paseo.webp.
+
+Instrucción original de generación
+Photorealistic-natural. Ultra wide landscape editorial adventure photograph for the hero of a Spanish pet GPS website. A joyful copper-colored Nova Scotia duck tolling retriever with white-tipped chest, realistic expressive eyes and long soft fur, bounding along a wild grassy path in soft morning sunlight, wearing only a plain olive canvas collar. Dog at three-quarter view coming toward the camera, face clearly seen, mouth relaxed, sun rim on fur. Compose dog entirely within rightmost half, face centered around x=76%, y=43%, keep some headroom above ears. Left half is calm dark out-of-focus green woodland and meadow for white typography that will be added by website designer. Hills rolling into hazy distance, grasses with fine seed heads. Premium outdoor field magazine, candid natural anatomy, tactile film, rich olive and forest greens, soft amber with a little atmospheric haze, sophisticated depth, easy to crop vertically. No writing, no logos, no map pins or overlays, no electronics on the collar. Image only.
