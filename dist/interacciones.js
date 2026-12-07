@@ -396,6 +396,10 @@ function initBanner(viewDeviceOnMap) {
       pin.style.left = (photo.offsetLeft + offsetX + width * Number(pin.dataset.x) / 100) + 'px';
       pin.style.top = (photo.offsetTop + offsetY + height * Number(pin.dataset.y) / 100) + 'px';
     }
+    if (getComputedStyle(busPin).position === 'static') {
+      placeCard();
+      return;
+    }
     // Slide the attachment along the bus roof until the line clears the car label.
     const sceneLeft = hero.getBoundingClientRect().left;
     const carLeft = carLabel.getBoundingClientRect().left - sceneLeft;
