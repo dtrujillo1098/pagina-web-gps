@@ -1,9 +1,10 @@
 LA UBI GPS
-Landing en español de localización GPS para vehículos, familias, empresas y mascotas. El catálogo con fichas del proveedor abarca los modelos para mascotas Xexun P02, X05 y X12.
+Landing en español de localización GPS para vehículos, familias, empresas y mascotas. La referencia que se presenta en la landing es el Xexun P02 para collar.
 
 Abrir dist/index.html con un navegador. No requiere instalación ni conexión.
 El texto está en dist/index.html, el diseño en dist/estilos.css y el mapa de ejemplo en dist/interacciones.js.
 Las fichas originales están en dist/fichas/. Las fotografías de los modelos se extrajeron de la portada de su propia ficha.
+En la sección Paquetes, el P02 se muestra por unidad y por cuatro. Al elegir una presentación, la demo permite ver esa cantidad de dispositivos en el mapa.
 El mapa muestra siete dispositivos con posiciones ficticias. Android e iOS cuentan con guías ilustrativas. La página no recopila ubicación ni se conecta a dispositivos.
 La marca se llama La Ubi. No se han añadido precios, un formulario de venta ni datos de contacto comerciales.
 

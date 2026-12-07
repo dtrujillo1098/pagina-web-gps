@@ -2,7 +2,7 @@
 
 Guía de localización GPS en español para vehículos particulares, familias, empresas y mascotas.
 
-La landing presenta un caso de uso para cada categoría y un mapa interactivo con siete dispositivos de ejemplo. Permite personalizar sus nombres, simular una llamada y probar las guías para Android y iPhone. La página funciona sin acceso a la ubicación del visitante. En el catálogo de mascotas se pueden comparar los modelos Xexun P02, X05 y X12 a partir de sus fichas técnicas.
+La landing presenta un caso de uso para cada categoría y un mapa interactivo con siete dispositivos de ejemplo. Permite personalizar sus nombres, simular una llamada y probar las guías para Android y iPhone. La página funciona sin acceso a la ubicación del visitante. La sección Equipos presenta la ficha del Xexun P02 para collar. En Paquetes se muestran la unidad y el paquete de cuatro, cada uno con su propia vista de ejemplo en el mapa.
 
 ## Abrir la landing
 

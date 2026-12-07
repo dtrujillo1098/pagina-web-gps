@@ -21,13 +21,11 @@ function coordinatesFor(option) {
   });
   const mq = matchMedia('(min-width:731px)');
   mq.addEventListener('change', () => menu(false));
-  const compare = document.getElementById('comparativa');
-  const openCompare = () => { compare.open = true; };
-  if (location.hash === '#comparativa') openCompare();
-  addEventListener('hashchange', () => { if (location.hash === '#comparativa') openCompare(); });
-  for (const link of document.querySelectorAll('[data-compare]')) link.addEventListener('click', openCompare);
   const select = document.getElementById('escenario');
   const map = document.getElementById('mapa');
+  const phone = map.closest('.map-wrap');
+  const deviceCount = phone.querySelector('.device-count');
+  const restoreDevices = phone.querySelector('#restore-devices');
   const buttons = Array.from(document.querySelectorAll('[data-mode]'));
   const points = map.querySelector('.map-points');
   const camera = map.querySelector('.map-camera');
@@ -120,11 +118,13 @@ function coordinatesFor(option) {
     map.dataset.view = mode;
     map.dataset.scenarioView = key;
     const zoomed = map.classList.contains('is-zoomed');
-    for (const [id, marker] of markers) {
-      marker.setAttribute('aria-pressed', String(id === key));
+    for (const device of select.options) {
+      const marker = markers.get(device.value);
+      const selected = device.value === key;
+      marker.setAttribute('aria-pressed', String(selected));
       const anchor = marker.parentElement;
-      anchor.hidden = zoomed && id !== key;
-      anchor.classList.toggle('map-callout', zoomed && mode === 'pos' && id === key);
+      anchor.hidden = device.disabled || (zoomed && !selected);
+      anchor.classList.toggle('map-callout', zoomed && mode === 'pos' && selected);
     }
     const translate = 'translate(' + x + ' ' + y + ')';
     map.querySelector('.zone-layer').setAttribute('transform', translate);
@@ -201,6 +201,36 @@ function coordinatesFor(option) {
     markers.get(device).focus({preventScroll: true});
   }
 
+  function setDeviceFilter(devices = null) {
+    for (const option of select.options) {
+      const excluded = devices !== null && !devices.includes(option.value);
+      option.disabled = excluded;
+      option.hidden = excluded;
+    }
+    const count = devices?.length ?? select.length;
+    deviceCount.textContent = count === 1 ? '1 dispositivo' : count + ' dispositivos';
+    restoreDevices.hidden = devices === null;
+  }
+
+  function scrollToPhone() {
+    const availableHeight = document.documentElement.clientHeight - mast.offsetHeight - 24;
+    const destination = phone.offsetHeight <= availableHeight ? phone : map.querySelector('.city-map');
+    destination.scrollIntoView({block: 'center'});
+  }
+
+  function previewDevices(devices) {
+    setDeviceFilter(devices);
+    if (devices) select.value = devices[0];
+    map.classList.remove('is-zoomed');
+    resetDevice();
+    markers.get(select.value).focus({preventScroll: true});
+    scrollToPhone();
+  }
+
+  for (const button of document.querySelectorAll('[data-preview-devices]')) {
+    button.addEventListener('click', () => previewDevices(button.dataset.previewDevices.split(' ')));
+  }
+  restoreDevices.addEventListener('click', () => previewDevices(null));
   select.addEventListener('change', resetDevice);
   function showAllDevices() {
     map.classList.remove('is-zoomed');
@@ -208,7 +238,6 @@ function coordinatesFor(option) {
     markers.get(select.value).focus({preventScroll: true});
   }
   map.querySelector('.map-overview').addEventListener('click', showAllDevices);
-  const phone = map.closest('.map-wrap');
   phone.addEventListener('keydown', event => {
     if (event.key === 'Escape' && map.classList.contains('is-zoomed')) showAllDevices();
   });
@@ -238,6 +267,7 @@ function coordinatesFor(option) {
     button.addEventListener('click', button === routeTab ? playRoute : () => render(button.dataset.mode));
   }
   document.querySelectorAll('[data-scenario]').forEach(link => link.addEventListener('click', () => {
+    setDeviceFilter();
     map.classList.remove('is-zoomed');
     select.value = link.dataset.scenario; resetDevice();
   }));
@@ -257,10 +287,9 @@ function coordinatesFor(option) {
   showGuide('android');
 
   initBanner(device => {
+    setDeviceFilter();
     zoomToDevice(device);
-    const availableHeight = document.documentElement.clientHeight - mast.offsetHeight - 24;
-    const destination = phone.offsetHeight <= availableHeight ? phone : map.querySelector('.city-map');
-    destination.scrollIntoView({block: 'center'});
+    scrollToPhone();
   });
 })();
 

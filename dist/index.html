@@ -36,7 +36,7 @@
 <header><div class="wrap mast">
 <a class="brand" href="#inicio" aria-label="La Ubi, inicio"><svg class="logo" aria-hidden="true"><use href="#i-brand"/></svg><span>La Ubi</span></a>
 <nav id="nav" aria-label="Navegación principal">
- <a href="#usos">Usos del GPS</a><a href="#funciones">La app</a><a href="#modelos">Equipos</a><a href="#preguntas">Preguntas</a>
+ <a href="#usos">Usos del GPS</a><a href="#opciones">Paquetes</a><a href="#funciones">La app</a><a href="#modelos">Equipos</a><a href="#preguntas">Preguntas</a>
 </nav>
 <a class="head-cta" href="#descargas"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Guía de descarga</a>
 <button class="mobile-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
@@ -99,6 +99,33 @@
   <h3>Flotas y carga</h3><p>Ubica un vehículo de reparto o un contenedor durante el traslado.</p>
   <a href="#funciones" data-scenario="empresa" aria-label="Ver ejemplo de empresas en el mapa">Ver en el mapa</a>
 </article></div></div></section>
+<section id="opciones" class="offers section" aria-labelledby="titulo-opciones"><div class="wrap">
+  <div class="section-head">
+    <h2 id="titulo-opciones">Por unidad o <em>en paquete.</em></h2>
+    <p>Elige uno o cuatro localizadores P02 para collar. Dale un nombre a cada uno y consulta sus ubicaciones en el mismo mapa de La Ubi.</p>
+  </div>
+  <div class="offer-grid">
+    <article class="offer" aria-labelledby="oferta-individual">
+      <div class="offer-art">
+        <img src="assets/p02.webp" width="247" height="166" alt="Un localizador P02 negro con soporte azul">
+      </div>
+      <h3 id="oferta-individual">P02 individual</h3>
+      <button type="button" class="offer-action" data-preview-devices="mascota" aria-controls="mapa">Ver 1 GPS en el mapa</button>
+    </article>
+    <article class="offer" aria-labelledby="oferta-paquete">
+      <div class="offer-art">
+        <div class="offer-pack" aria-hidden="true">
+          <img src="assets/p02.webp" width="247" height="166" alt="">
+          <img src="assets/p02.webp" width="247" height="166" alt="">
+          <img src="assets/p02.webp" width="247" height="166" alt="">
+          <img src="assets/p02.webp" width="247" height="166" alt="">
+        </div>
+      </div>
+      <h3 id="oferta-paquete">Paquete de 4 P02</h3>
+      <button type="button" class="offer-action" data-preview-devices="familia mascota carro empresa" aria-controls="mapa">Ver los 4 GPS en el mapa</button>
+    </article>
+  </div>
+</div></section>
 <section id="funciones" class="experience section"><div class="wrap experience-in">
 <div class="explainer">
 <p class="kicker">Demo de la app</p><h2>Tus dispositivos,<br><em>en un solo mapa.</em></h2>
@@ -119,7 +146,7 @@
 </div><p id="device-notice" class="notice" role="status"></p>
 </div><div class="map-wrap">
 <div class="phone-speaker" aria-hidden="true"></div>
-<div class="phone-header"><svg class="phone-logo" aria-hidden="true"><use href="#i-brand"/></svg><div><span class="phone-brand">La Ubi</span><h3>Bogotá, D. C.</h3></div><span class="device-count">7 dispositivos</span></div>
+<div class="phone-header"><svg class="phone-logo" aria-hidden="true"><use href="#i-brand"/></svg><div><span class="phone-brand">La Ubi</span><h3>Bogotá, D. C.</h3></div><div class="phone-devices"><span class="device-count" role="status">7 dispositivos</span><button type="button" id="restore-devices" aria-controls="mapa" hidden>Ver demo completa</button></div></div>
 <div class="options" role="group" aria-label="Vista del mapa">
 <button type="button" data-mode="pos" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Ubicación</button><button type="button" data-mode="ruta" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg>Recorrido</button><button type="button" data-mode="zona" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-fence"/></svg>Zona</button>
 </div><figure class="map-card" id="mapa" data-view="pos" data-scenario-view="carro"><div class="city-map">
@@ -163,26 +190,41 @@
  <li>Cuando La Ubi esté disponible, busca <strong>La Ubi GPS</strong> y abre la ficha de la app.</li>
  <li>Toca <strong>Obtener</strong> y confirma la instalación en tu iPhone. Al terminar, abre La Ubi para vincular tu GPS.</li>
  </ol></section></div></div></section>
-<section id="modelos" class="models section"><div class="wrap">
-<div class="kicker"><span></span> Catálogo de mascotas · Xexun</div>
-<div class="section-head"><h2>Localizadores <em>para collar.</em></h2><p>Compara el peso, la batería y la protección de los tres localizadores Xexun para mascotas.</p></div>
-<div class="cards">
-<article class="card"><div class="device d-p02"><span class="model-tag">XEXUN / P02</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/p02.webp" alt="P02 negro con soporte de silicona azul" width="247" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>P02</h3><span>Precisión GPS</span></div><p>Combina varias redes de satélites. Su luz y su señal sonora te ayudan a encontrar a tu mascota de cerca.</p><div class="chips"><span>1.000 mAh</span><span>45 g</span><span>IP68</span></div></div></article>
-<article class="card"><div class="device d-x05"><span class="model-tag">XEXUN / X05</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x05.webp" alt="Vista lateral del localizador blanco X05 con pasos para el collar" width="389" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X05</h3><span>Seguimiento esencial</span></div><p>El más ligero de los tres. Puede registrar la ubicación solo cuando tu mascota se mueve para ahorrar batería.</p><div class="chips"><span>750 mAh</span><span>40 g</span><span>IP65</span></div></div></article>
-<article class="card"><div class="device d-x12"><span class="model-tag">XEXUN / X12</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x12.webp" alt="Localizador blanco X12 con rejilla circular en la cara superior" width="726" height="655" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X12</h3><span>Actividad y entorno</span></div><p>Distingue el reposo, los paseos y las carreras. También mide la temperatura ambiental alrededor de tu mascota.</p><div class="chips"><span>800 mAh</span><span>≈ 45 g</span><span>IP68</span></div></div></article>
-</div>
-<details class="compare" id="comparativa"><summary><span><svg class="ico"><use href="#i-sliders"/></svg>Comparar los tres modelos</span><span class="plus" aria-hidden="true"></span></summary><div class="table-wrap"><table><caption class="sr">Comparación de los modelos GPS Xexun</caption><thead><tr><th scope="col">Características</th><th scope="col">P02</th><th scope="col">X05</th><th scope="col">X12</th></tr></thead><tbody>
-<tr><th scope="row">Precisión declarada*</th><td>&lt; 3 m</td><td>&lt; 10 m</td><td>&lt; 10 m</td></tr><tr><th scope="row">Batería</th><td>1.000 mAh</td><td>750 mAh</td><td>800 mAh</td></tr><tr><th scope="row">Peso</th><td>45 g</td><td>40 g</td><td>≈ 45 g</td></tr><tr><th scope="row">Protección</th><td>IP68</td><td>IP65</td><td>IP68</td></tr><tr><th scope="row">Red móvil</th><td>4G</td><td>4G</td><td>2G / 3G / 4G</td></tr><tr><th scope="row">Tipo de SIM</th><td>Nano SIM</td><td>Nano SIM</td><td>Nano SIM</td></tr><tr><th scope="row">Tiempo de carga</th><td>2 horas</td><td>2 horas</td><td>2 horas</td></tr></tbody></table></div><p class="table-note">* Cifras del fabricante. La precisión depende del entorno donde se encuentre el dispositivo.</p></details>
+<section id="modelos" class="models section" aria-labelledby="titulo-equipo"><div class="wrap">
+  <div class="section-head">
+    <h2 id="titulo-equipo">GPS P02 <em>para collar.</em></h2>
+    <p>El P02 de Xexun combina varias redes de satélites para ubicar a tu mascota. Cuando estás cerca, puedes guiarte por la luz y la señal sonora del equipo.</p>
+  </div>
+  <article class="equipment-card" id="modelo-p02" aria-labelledby="titulo-ficha">
+    <div class="equipment-photo"><img src="assets/p02.webp" alt="Localizador Xexun P02 con soporte para collar" width="247" height="166" loading="lazy"></div>
+    <div class="equipment-info" id="comparativa">
+      <h3 id="titulo-ficha">Ficha técnica del P02</h3>
+      <dl class="equipment-specs">
+        <div><dt>Peso</dt><dd>45 g</dd></div>
+        <div><dt>Protección</dt><dd>IP68</dd></div>
+        <div><dt>Batería</dt><dd>1.000 mAh</dd></div>
+        <div><dt>Tiempo de carga</dt><dd>2 horas</dd></div>
+        <div><dt>Red móvil</dt><dd>4G</dd></div>
+        <div><dt>Tarjeta SIM</dt><dd>Nano SIM</dd></div>
+      </dl>
+      <p>El fabricante indica una precisión GPS de menos de 3 m. La precisión depende del entorno.</p>
+    </div>
+  </article>
 </div></section>
 
 <section id="preguntas" class="faq section"><div class="wrap faq-in"><div><div class="kicker"><span></span> Antes de elegir</div><h2>Preguntas <em>frecuentes.</em></h2></div><div class="faq-list"><details><summary>¿Cómo funciona el GPS con una SIM internacional?<span class="plus" aria-hidden="true"></span></summary><p>El GPS calcula una posición y la SIM la transmite por la red móvil. La propuesta de La Ubi contempla una SIM internacional. La cobertura dependerá del plan, de las redes asociadas y del modelo de equipo.</p></details>
 <details><summary>¿Puedo llamar a un equipo?<span class="plus" aria-hidden="true"></span></summary><p>La llamada de voz está prevista para equipos y planes que la admitan. Puedes probar cómo se vería el control en la vista de ejemplo.</p></details>
-<details><summary>¿Qué modelos puedo comparar aquí?<span class="plus" aria-hidden="true"></span></summary><p>El catálogo incluye tres localizadores para collar de Xexun. Las secciones de vehículos, familias y empresas explican posibles usos y criterios de elección. Aún no contamos con fichas de equipos específicos para esas tres categorías.</p></details>
-<details><summary>¿Los modelos para collar necesitan una SIM?<span class="plus" aria-hidden="true"></span></summary><p>Sí. Los tres modelos utilizan una Nano SIM para enviar datos. Antes de elegir un equipo, confirma con tu operador la compatibilidad de red y el plan disponible en tu zona.</p></details>
-<details><summary>¿Qué pasa si un localizador para mascotas pierde la señal?<span class="plus" aria-hidden="true"></span></summary><p>La posición en la plataforma puede quedar desactualizada. Las fichas del P02 y del X05 indican que guardan datos sin conexión y los envían cuando recuperan la red. La ficha del X12 no especifica esa función.</p></details>
-<details><summary>¿Cuánto dura la batería de los modelos para mascotas?<span class="plus" aria-hidden="true"></span></summary><p>El fabricante indica 7 días para el P02 con 8 horas de movimiento diario y 10 días en espera para el X05. Son condiciones distintas. La ficha del X12 no indica autonomía. La frecuencia de seguimiento y la cobertura influyen en el uso real.</p></details>
+<details><summary>¿El paquete de cuatro incluye el mismo GPS?<span class="plus" aria-hidden="true"></span></summary><p>Sí. La presentación individual incluye un P02 y el paquete incluye cuatro del mismo modelo. En la demo puedes verlos juntos en el mapa y darle un nombre a cada uno.</p></details>
+<details><summary>¿Qué SIM usa el P02?<span class="plus" aria-hidden="true"></span></summary><p>El P02 usa una Nano SIM para enviar su ubicación por la red 4G. La cobertura depende del operador y del plan.</p></details>
+<details><summary>¿Qué pasa si el P02 pierde la señal móvil?<span class="plus" aria-hidden="true"></span></summary><p>Mientras está sin conexión, el P02 guarda datos de ubicación. Cuando recupera la red, los envía y la posición en la app se actualiza.</p></details>
+<details><summary>¿Cuánto dura la batería del P02?<span class="plus" aria-hidden="true"></span></summary><p>El fabricante indica 7 días con 8 horas de movimiento diario. La frecuencia de seguimiento y la cobertura influyen en la duración real.</p></details>
 
 </div></div></section>
 
 </main><footer><div class="wrap foot"><a href="#inicio" class="brand" aria-label="La Ubi, volver al inicio"><svg class="logo" aria-hidden="true"><use href="#i-brand"/></svg><span>La Ubi</span></a><p>Demo de La Ubi GPS</p><a class="top-link" href="#inicio">Volver al inicio</a></div></footer>
+<button type="button" class="whatsapp-button" popovertarget="whatsapp-aviso" aria-label="WhatsApp">
+  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.6 8.6 0 0 1-12.8 7.5l-4.5 1.2 1.2-4.4A8.6 8.6 0 1 1 20.5 12Z"/><path fill="currentColor" stroke="none" d="M8.3 7.2c.4-.1.7 0 .9.4l.9 2c.2.4-.3.9-.7 1.3.8 1.5 2 2.7 3.7 3.3l.8-1c.2-.3.5-.3.8-.2l1.9.9c.3.1.4.4.3.8-.2 1.1-1 1.8-2 1.9-2.6.1-6.5-2.5-7.8-5.5-.6-1.5-.5-3.1 1.2-3.9Z"/></svg>
+  <span>WhatsApp</span>
+</button>
+<p id="whatsapp-aviso" popover>Contacto por WhatsApp próximamente.</p>
 </body></html>
