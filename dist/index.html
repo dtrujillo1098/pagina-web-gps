@@ -1,12 +1,19 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#182c22">
-<title>Meridiano GPS | Vehículos, familias, empresas y mascotas</title>
-<meta name="description" content="Explora usos del GPS para tu carro, los trayectos de tus hijos, flotas y mascotas. Prueba el mapa de ejemplo y consulta el catálogo Xexun para mascotas.">
-<link rel="icon" href="assets/marca.svg" type="image/svg+xml"><link rel="preload" as="image" href="assets/ciudad.webp"><link rel="stylesheet" href="estilos.css"><script src="interacciones.js" defer></script>
-</head><body>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#073d3c">
+<title>La Ubi GPS | Localización para familias, vehículos y empresas</title>
+<meta name="description" content="Explora la demo de La Ubi. Descubre localizadores con SIM, personaliza tus dispositivos en un mapa de ejemplo y conoce los pasos para Android y iPhone.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/bogota.webp">
+<link rel="stylesheet" href="estilos.css">
+<script src="interacciones.js" defer></script>
+</head>
+<body id="inicio">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs"><defs>
-<symbol id="i-globe" viewBox="0 0 40 40"><g transform="rotate(34 20 20)"><ellipse cx="20" cy="20" rx="14" ry="16"/><ellipse cx="20" cy="20" rx="6" ry="16"/><path d="M6 20h28"/></g></symbol>
+
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
 <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="17" r="2.5"/><circle cx="19" cy="7" r="2.5"/><path d="M7.5 17H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h4.5"/></symbol>
 <symbol id="i-fence" viewBox="0 0 24 24"><path d="m12 2 8 4.8V16L12 22l-8-6V6.8Z"/><path d="m8.8 12.2 2.2 2.2 4.4-5"/></symbol>
@@ -17,53 +24,165 @@
 <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
 <symbol id="i-car" viewBox="0 0 24 24"><path d="m4 10 2.1-5h11.8l2.1 5M3 11l1-1h16l1 1v7H3zM5 18v2m14-2v2M6 14h2m8 0h2"/></symbol>
 <symbol id="i-family" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M2.5 20v-2.5A6.5 6.5 0 0 1 14 13.3M12.5 20v-1.5a4.5 4.5 0 0 1 9 0V20"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="16" rx="3"/><path d="M4 12h16M8 19v2m8-2v2M7 15h2m6 0h2M12 4v8"/></symbol>
 <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 5h12v12H9m-4 0H2zM14 9h4l4 5v3h-2m-5 0h-1"/><circle cx="7" cy="17.7" r="2"/><circle cx="17.5" cy="17.7" r="2"/></symbol>
 <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="5" cy="10" rx="1.6" ry="2.4" transform="rotate(-20 5 10)"/><ellipse cx="9.6" cy="6.3" rx="1.6" ry="2.4"/><ellipse cx="14.7" cy="6.3" rx="1.6" ry="2.4"/><ellipse cx="19.1" cy="10" rx="1.6" ry="2.4" transform="rotate(20 19.1 10)"/><path d="M6.7 15.9c1.3-1.2 2-4.2 5.3-4.2s4 3 5.3 4.2c2.1 2 .9 5-1.7 4.8-1.1-.1-2.2-1-3.6-1s-2.5.9-3.6 1c-2.6.2-3.8-2.8-1.7-4.8Z"/></symbol>
+<symbol id="i-brand" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 1.5c-9.2 0-15.3 6.2-15.3 14.7 0 8.5 9.8 18.3 14.1 22a1.8 1.8 0 0 0 2.4 0c4.3-3.7 14.1-13.5 14.1-22C35.3 7.7 29.2 1.5 20 1.5Zm-7.9 11.1h4.5v5.2a3.4 3.4 0 1 0 6.8 0v-5.2h4.5v5.2a7.9 7.9 0 1 1-15.8 0Z" fill-rule="evenodd"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.7"/><path d="M10 5h4m-3 14h2"/></symbol>
+<symbol id="i-call" viewBox="0 0 24 24"><path d="M6 3 3.5 5.1C2 8.7 5 14 8.2 17.1c3.4 3.5 8.4 5.1 10.7 3.7l2.1-2.4-4.9-3.2-1.8 1.7a14.8 14.8 0 0 1-7-7l1.7-1.8Z"/></symbol>
 </defs></svg>
+
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header id="inicio"><div class="wrap mast"><a href="#inicio" class="brand" aria-label="Meridiano GPS, inicio"><svg class="logo"><use href="#i-globe"/></svg><span>meridiano</span><b>GPS</b></a>
-<nav id="nav" aria-label="Navegación principal"><a href="#usos">Usos del GPS</a><a href="#funciones">Mapa de ejemplo</a><a href="#preguntas">Preguntas</a></nav>
-<a class="head-cta" href="#modelos"><svg class="ico"><use href="#i-sliders"/></svg> Ver catálogo</a>
-<button class="mobile-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><svg class="ico"><use href="#i-menu"/></svg></button></div></header>
+<header><div class="wrap mast">
+<a class="brand" href="#inicio" aria-label="La Ubi, inicio"><svg class="logo" aria-hidden="true"><use href="#i-brand"/></svg><span>La Ubi</span></a>
+<nav id="nav" aria-label="Navegación principal">
+ <a href="#usos">Usos del GPS</a><a href="#funciones">La app</a><a href="#modelos">Equipos</a><a href="#preguntas">Preguntas</a>
+</nav>
+<a class="head-cta" href="#descargas"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Guía de descarga</a>
+<button class="mobile-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+</div></header>
 <main id="contenido">
-<section class="hero" aria-labelledby="titulo"><img fetchpriority="high" class="hero-photo" src="assets/ciudad.webp" alt="Vista de una vía arbolada entre viviendas y comercios de un barrio" width="1774" height="887">
-<div class="hero-shade"></div><div class="hero-in wrap"><div class="hero-text">
-<div class="kicker hero-kicker"><span></span> Guía de localización GPS</div>
-<h1 id="titulo">Tu mundo,<br><em>en el mapa.</em></h1>
-<p>Encuentra el GPS adecuado para tu carro, los trayectos de tus hijos, la flota de tu empresa o los paseos de tu mascota.</p>
-<div class="hero-actions"><a class="btn primary" href="#usos"><svg class="ico"><use href="#i-cross"/></svg>Explorar usos</a><a class="hero-link" href="#funciones">Probar el mapa</a></div>
-</div></div>
-<svg class="hero-track" aria-hidden="true" viewBox="0 0 215 70"><path d="M2 63c20-21 37-24 60-14s38 4 44-9c9-22 28-23 51-12 10 4 18 1 29-9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 6"/><circle cx="189" cy="16" r="10" stroke="currentColor" fill="none"/><circle cx="189" cy="16" r="3" fill="currentColor"/></svg>
-</section>
-<nav class="strip" aria-label="Usos del GPS"><div class="wrap strip-in context-strip"><a href="#uso-carro"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg>Vehículos</a><a href="#uso-familia"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg>Familias</a><a href="#uso-empresa"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Empresas</a><a href="#uso-mascota"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Mascotas</a></div></nav>
-<section id="usos" class="section use-section"><div class="wrap"><div class="kicker"><span></span> Usos del GPS</div><div class="section-head"><h2>¿Qué quieres <em>localizar?</em></h2><p>El punto de partida es el recorrido que te interesa. Cada uso requiere un equipo y una forma de compartir la ubicación distintos.</p></div><div class="use-grid"><article class="use-card" id="uso-carro"><div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></div><h3>Tu carro</h3><p>Recuerda dónde lo estacionaste o revisa el recorrido de un viaje cuando compartes el carro en casa.</p><p class="criteria">Al elegir, revisa cómo se instala el equipo, cómo se alimenta y qué cobertura tiene en tus rutas.</p><a href="#funciones" data-scenario="carro" aria-label="Ver ejemplo de GPS para vehículos">Ver ejemplo en el mapa</a></article><article class="use-card" id="uso-familia"><div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg></div><h3>Tus hijos</h3><p>Si tu hijo ya vuelve del colegio por su cuenta, pueden acordar compartir la ubicación durante ese trayecto.</p><p class="criteria">Decidan juntos quién puede ver el recorrido y cuándo termina la ubicación compartida.</p><a href="#funciones" data-scenario="familia" aria-label="Ver ejemplo de GPS para familias">Ver ejemplo en el mapa</a></article><article class="use-card" id="uso-empresa"><div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg></div><h3>Tu empresa</h3><p>Ubicar vehículos y activos ayuda a coordinar una recogida, revisar una ruta o saber qué unidad está cerca de un cliente.</p><p class="criteria">Revisa cuántos equipos admite la plataforma y qué información necesita ver cada persona del equipo.</p><a href="#funciones" data-scenario="empresa" aria-label="Ver ejemplo de GPS para empresas">Ver ejemplo en el mapa</a></article><article class="use-card" id="uso-mascota"><div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg></div><h3>Tu mascota</h3><p>Consulta por dónde ha paseado o define una zona segura alrededor de casa para recibir avisos de entrada o salida.</p><p class="criteria">Compara el peso del equipo, la sujeción al collar y la frecuencia con la que actualiza su posición.</p><a href="#modelos">Ver modelos para collar</a></article></div></div></section>
-<section id="funciones" class="experience section"><div class="experience-in wrap"><div class="explainer"><div class="kicker"><span></span> Mapa de ejemplo</div><h2>Así se ve <em>un recorrido.</em></h2><p>Elige un caso y explora la ubicación, el recorrido y las zonas. Los datos son ficticios y las funciones disponibles dependen del equipo y de su plataforma.</p><label class="scenario-label" for="escenario">Ver un ejemplo de</label><div class="select-wrap"><select id="escenario" name="escenario"><option value="carro">Un viaje en carro</option><option value="familia">El regreso del colegio</option><option value="empresa">Una ruta de reparto</option><option value="mascota">Un paseo con tu mascota</option></select></div><div class="options" role="group" aria-label="Seleccionar función del ejemplo"><button type="button" data-mode="pos" aria-pressed="true"><svg class="ico"><use href="#i-pin"/></svg>Ubicación</button><button type="button" data-mode="ruta" aria-pressed="false"><svg class="ico"><use href="#i-route"/></svg>Recorrido</button><button type="button" data-mode="zona" aria-pressed="false"><svg class="ico"><use href="#i-fence"/></svg>Zona segura</button></div></div>
-<figure class="map-card" id="mapa" data-view="pos" data-scenario-view="carro"><svg class="map-drawing" viewBox="0 0 520 267" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0v35" fill="none" stroke="#c4ceb6" stroke-width=".65"/></pattern><pattern id="grove" width="13" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="7" r="1.1" fill="#9dae91"/></pattern></defs>
-<rect width="520" height="267" fill="#e4e8d7"/><path d="M0 0h224l-40 55-57 13-42 27-85 19zM369 0h151v125l-75-46z" fill="#cbd7bc"/><path d="M0 0h224l-40 55-57 13-42 27-85 19zM369 0h151v125l-75-46z" fill="url(#grove)"/><rect width="520" height="267" fill="url(#grid)"/><g stroke="#c4cfb7" stroke-width="1.2" fill="none"><path d="M-12 182C114 182 109 100 175 94S273 91 294-12M-12 190C119 186 115 109 180 102S283 90 302-12M-12 198C129 190 121 118 185 110S293 93 310-12M-12 206C132 201 124 128 194 118S300 99 318-12M302 282c15-75 66-83 126-94s85-38 104-73M311 282c16-66 70-74 125-87s76-35 92-65M320 282c16-59 67-67 123-81s67-32 87-59M329 282c14-52 61-56 120-73s64-31 83-52"/></g>
-<path d="M-12 105c85 38 123-6 184 11s74 79 140 81 96-44 222-18" fill="none" stroke="#9cbcc0" stroke-width="12"/><path d="M-12 105c85 38 123-6 184 11s74 79 140 81 96-44 222-18" fill="none" stroke="#c0d7d7" stroke-width="7"/>
-<g fill="none" stroke="#f9f7ee" stroke-width="8"><path d="M-15 241c74-11 126-40 174-80s104-44 164-69S430 37 537 48"/><path d="M88-13c15 31 48 52 56 84s-3 77 25 104 62 43 64 104"/><path d="M293-12c-9 67 14 88 66 128s83 104 75 168"/></g><g font-family="Arial,sans-serif" font-size="10" fill="#56654e" letter-spacing="2"><text x="42" y="57">CENTRO</text><text x="359" y="243">EL PRADO</text></g>
-<g class="zone-layer"><ellipse cx="311" cy="111" rx="92" ry="58" fill="#b9d25f" fill-opacity=".52" stroke="#48652d" stroke-width="2.5" stroke-dasharray="6 5"/></g>
-<g class="route-layer"><path d="M116 184c18-4 33-17 55-34 23-18 38-14 49-17 26-7 34-26 54-25 11 1 28 10 47-6" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/><path d="M116 184c18-4 33-17 55-34 23-18 38-14 49-17 26-7 34-26 54-25 11 1 28 10 47-6" fill="none" stroke="#477452" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 7"/><circle cx="116" cy="184" r="5" fill="#fff" stroke="#477452" stroke-width="2"/></g>
-<g class="map-marker" transform="translate(322 101)"><circle r="25" fill="#8dab4c" fill-opacity=".25"/><circle r="13" fill="#cedf83" stroke="#254c38" stroke-width="2"/><circle r="5" fill="#254c38"/></g>
-</svg><div class="map-label"><span class="mini-cross">✳</span> Mapa de ejemplo</div><figcaption aria-live="polite"><b id="mode-title">El carro estacionado</b><span id="mode-caption">El punto indica dónde quedó el carro al terminar el viaje.</span></figcaption></figure>
-</div></section>
+<section class="hero" aria-labelledby="titulo">
+<img class="hero-photo" src="assets/bogota.webp" alt="Mateo camina con su mamá y Luna, su golden retriever, junto a una avenida de Bogotá por la que pasan un TransMilenio rojo, un carro y un camión." fetchpriority="high" width="1774" height="887">
+<div class="hero-shade"></div>
+<div class="scene-overlay" role="group" aria-label="Ubicaciones de ejemplo en Bogotá" hidden>
+  <button class="scene-pin" type="button" data-key="nino" data-device="familia" data-x="63" data-y="59.5" data-name="Mateo" aria-label="Ver la ubicación de Mateo, el niño" aria-expanded="false" aria-controls="scene-info">
+    <span class="pin-face"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg><span class="pin-name"></span></span>
+  </button>
+  <button class="scene-pin" type="button" data-key="perro" data-device="mascota" data-x="82.4" data-y="81" data-name="Luna" aria-label="Ver la ubicación de Luna, la golden retriever" aria-expanded="false" aria-controls="scene-info">
+    <span class="pin-face"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg><span class="pin-name"></span></span>
+  </button>
+  <button class="scene-pin" type="button" data-key="carro" data-device="carro" data-x="57.0" data-y="57.7" data-name="Rayo" aria-label="Ver la ubicación de Rayo, el carro" aria-expanded="false" aria-controls="scene-info">
+    <span class="pin-face"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg><span class="pin-name"></span></span>
+  </button>
+  <button class="scene-pin" type="button" data-key="camion" data-device="empresa" data-x="92.7" data-y="54.9" data-name="Titán" aria-label="Ver la ubicación de Titán, el camión" aria-expanded="false" aria-controls="scene-info">
+    <span class="pin-face"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg><span class="pin-name"></span></span>
+  </button>
+  <button class="scene-pin" type="button" data-key="bus" data-device="bus" data-x="51.8" data-y="54" data-name="Martha" aria-label="Ver la ubicación de Martha, de camino al trabajo en TransMilenio" aria-expanded="false" aria-controls="scene-info">
+    <span class="pin-face"><svg class="ico" aria-hidden="true"><use href="#i-bus"/></svg><span class="bus-caption"><span class="pin-name"></span><span class="pin-status">De camino al trabajo</span></span></span>
+    <span class="bus-stem" aria-hidden="true"></span>
+  </button>
+  <aside id="scene-info" class="scene-info" aria-label="Ubicación de ejemplo" hidden>
+    <div class="scene-info-top"><strong id="scene-name"></strong><button id="scene-close" type="button" aria-label="Cerrar ubicación">×</button></div>
+    <span id="scene-place"></span>
+    <span id="scene-coordinates"></span>
+    <small>Bogotá · Ubicación de ejemplo</small>
+    <button type="button" class="btn scene-map-action" id="scene-map" aria-controls="mapa"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Ver en el mapa</button>
+  </aside>
+</div><div class="hero-in wrap">
+<div class="hero-text">
+<div class="hero-kicker">Localización GPS con SIM</div>
+<h1 id="titulo">¿Por dónde <em>va?</em></h1>
+<p>Del paseo con tu mascota a la ruta de un contenedor. Explora cómo ubicar a tu familia, tus vehículos y tu carga en un mismo mapa.</p>
+<div class="hero-actions"><a class="btn primary" href="#funciones"><svg class="ico" aria-hidden="true"><use href="#i-cross"/></svg>Probar la demo</a><a class="hero-link" href="#descargas">Cómo descargar la app</a></div>
+<p class="scene-help">Toca un nombre en la foto para ver su ubicación de ejemplo.</p>
+</div></div></section>
+<section class="use-section section" id="usos"><div class="wrap">
+<div class="section-head"><h2>¿Qué quieres <em>ubicar?</em></h2></div>
+<div class="use-grid"><article class="use-card" id="uso-carro">
+  <div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></div>
+  <h3>Carros y motos</h3><p>Recuerda dónde estacionaste o consulta el recorrido de tu vehículo.</p>
+  <a href="#funciones" data-scenario="carro" aria-label="Ver ejemplo de vehículos en el mapa">Ver en el mapa</a>
+</article>
+<article class="use-card" id="uso-familia">
+  <div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg></div>
+  <h3>Personas y familias</h3><p>Acuerden cuándo compartir la ubicación en el camino a casa o al colegio.</p>
+  <a href="#funciones" data-scenario="familia" aria-label="Ver ejemplo de familias en el mapa">Ver en el mapa</a>
+</article>
+<article class="use-card" id="uso-mascota">
+  <div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg></div>
+  <h3>Mascotas</h3><p>Sigue el paseo de tu perro o consulta la última posición de su collar.</p>
+  <a href="#funciones" data-scenario="mascota" aria-label="Ver ejemplo de mascotas en el mapa">Ver en el mapa</a>
+</article>
+<article class="use-card" id="uso-empresa">
+  <div class="use-symbol"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg></div>
+  <h3>Flotas y carga</h3><p>Ubica un vehículo de reparto o un contenedor durante el traslado.</p>
+  <a href="#funciones" data-scenario="empresa" aria-label="Ver ejemplo de empresas en el mapa">Ver en el mapa</a>
+</article></div></div></section>
+<section id="funciones" class="experience section"><div class="wrap experience-in">
+<div class="explainer">
+<p class="kicker">Demo de la app</p><h2>Tus dispositivos,<br><em>en un solo mapa.</em></h2>
+<p>Toca un nombre en el mapa de Bogotá para ver dónde está. También puedes explorar su recorrido, cambiarle el nombre o probar una llamada. Las ubicaciones son de ejemplo.</p>
+<label class="scenario-label" for="escenario">Mis dispositivos</label>
+<div class="select-wrap"><select id="escenario">
+<option value="carro" data-label="Rayo" data-icon="i-car" data-lat="4.7023" data-lon="-74.0417" data-place="Unicentro · Usaquén" data-note="Estacionado cerca de Unicentro.">Rayo · carro</option>
+<option value="familia" data-label="Mateo" data-icon="i-family" data-lat="4.6768" data-lon="-74.0483" data-place="Parque de la 93 · Chicó" data-note="De regreso del colegio por el Chicó.">Mateo · mochila</option>
+<option value="mascota" data-label="Luna" data-icon="i-paw" data-lat="4.6581" data-lon="-74.0942" data-place="Parque Simón Bolívar" data-note="De paseo por el parque Simón Bolívar.">Luna · collar GPS</option>
+<option value="empresa" data-label="Titán" data-icon="i-truck" data-lat="4.6424" data-lon="-74.12" data-place="Montevideo · Zona Industrial" data-note="En su ruta de reparto por Montevideo.">Titán · camión de reparto</option>
+<option value="bus" data-label="Martha" data-icon="i-bus" data-lat="4.6165" data-lon="-74.0694" data-place="Museo Nacional · TransMilenio" data-note="De camino al trabajo en TransMilenio.">Martha · TransMilenio</option>
+<option value="moto" data-label="Mi moto" data-icon="i-pin" data-lat="4.7105" data-lon="-74.1098" data-place="Portal 80 · Engativá" data-note="Estacionada cerca del Portal 80.">Mi moto</option>
+<option value="carga" data-label="Contenedor 24" data-icon="i-truck" data-lat="4.6763" data-lon="-74.146" data-place="Fontibón" data-note="En un depósito de Fontibón.">Contenedor 24</option>
+</select></div>
+<div class="toolbox">
+<details class="personalizar"><summary>Personalizar nombre</summary><form id="name-form"><label for="device-name">Nombre del dispositivo</label><input type="text" id="device-name" maxlength="32" required autocomplete="off"><button type="submit">Guardar nombre</button></form></details>
+<button type="button" class="call-button" id="call-demo"><svg class="ico" aria-hidden="true"><use href="#i-call"/></svg>Probar llamada</button>
+</div><p id="device-notice" class="notice" role="status"></p>
+</div><div class="map-wrap">
+<div class="phone-speaker" aria-hidden="true"></div>
+<div class="phone-header"><svg class="phone-logo" aria-hidden="true"><use href="#i-brand"/></svg><div><span class="phone-brand">La Ubi</span><h3>Bogotá, D. C.</h3></div><span class="device-count">7 dispositivos</span></div>
+<div class="options" role="group" aria-label="Vista del mapa">
+<button type="button" data-mode="pos" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Ubicación</button><button type="button" data-mode="ruta" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg>Recorrido</button><button type="button" data-mode="zona" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-fence"/></svg>Zona</button>
+</div><figure class="map-card" id="mapa" data-view="pos" data-scenario-view="carro"><div class="city-map">
+<div class="map-camera">
+<img class="city-base" src="assets/mapa-bogota.webp" alt="Mapa de Bogotá con las vías, parques y localidades de la ciudad" width="720" height="860">
+<img class="city-detail" src="assets/mapa-bogota-detalle.webp" alt="" width="1800" height="2150" loading="lazy">
+<svg class="map-tracks" viewBox="0 0 360 430" aria-hidden="true">
+  <g class="zone-layer"><ellipse rx="24" ry="20" fill="#64afa0" fill-opacity=".28" stroke="#217567" stroke-width="2" stroke-dasharray="4 3"/></g>
+  <g class="route-layer" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="route-halo" stroke="white" stroke-width="6"/><path class="route-line" stroke="#087666" stroke-width="3"/>
+    <circle class="route-origin" r="3.5" fill="white" stroke="#087666" stroke-width="1.5"/>
+    <circle r="3.5" fill="#087666" stroke="white" stroke-width="1.5"/>
+  </g>
+</svg>
+<div class="map-points" role="group" aria-label="Dispositivos en Bogotá"></div>
+</div>
+<button type="button" class="map-overview" aria-controls="mapa"><svg class="ico" aria-hidden="true"><use href="#i-cross"/></svg>Ver todos</button>
+<div class="route-controls" role="group" aria-label="Reproducción del recorrido">
+  <button type="button" id="route-pause" disabled>Pausar</button>
+  <button type="button" id="route-restart">Desde el inicio</button>
+</div>
+<!-- Map image cropped and exported in WebP from https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer
+     Source: https://ideca.gov.co/recursos/mapas-e-imagenes/mapa-de-referencia
+     Basemap license: https://creativecommons.org/licenses/by-sa/4.0/ -->
+<small class="map-credit" title="Mapa de referencia de Bogotá. Recorte del mapa base de IDECA y la Unidad Administrativa Especial de Catastro Distrital.">© IDECA · UAECD · CC BY-SA 4.0</small>
+</div><figcaption aria-live="polite"><b id="mode-title"></b><span id="mode-caption"></span><small id="map-coordinates"></small></figcaption></figure><div class="phone-home" aria-hidden="true"></div></div></div></section>
+<section class="downloads section" id="descargas" aria-labelledby="tit-descargas"><div class="wrap download-in">
+<div class="download-intro"><div class="kicker">Guía de descarga</div><h2 id="tit-descargas">La Ubi en<br><em>tu celular.</em></h2>
+<p>Selecciona tu sistema para ver cómo se instalaría La Ubi GPS. Esta guía es una vista previa.</p></div>
+<div class="download-guide"><div class="os-buttons" role="group" aria-label="Sistema operativo">
+<button type="button" data-os="android" aria-controls="guia-android" aria-pressed="true">Android</button>
+<button type="button" data-os="ios" aria-controls="guia-ios" aria-pressed="false">iPhone · iOS</button></div>
+<section class="os-panel" id="guia-android" aria-label="Pasos para Android">
+ <h3>Instalar en Android</h3><ol>
+ <li>Abre <strong>Google Play</strong> en tu celular.</li>
+ <li>Cuando La Ubi esté disponible, busca <strong>La Ubi GPS</strong> y abre la ficha de la app.</li>
+ <li>Toca <strong>Instalar</strong>. Al terminar, abre La Ubi para vincular tu GPS.</li>
+ </ol></section><section class="os-panel" id="guia-ios" aria-label="Pasos para iPhone">
+ <h3>Instalar en iPhone</h3><ol>
+ <li>Abre <strong>App Store</strong> en tu celular.</li>
+ <li>Cuando La Ubi esté disponible, busca <strong>La Ubi GPS</strong> y abre la ficha de la app.</li>
+ <li>Toca <strong>Obtener</strong> y confirma la instalación en tu iPhone. Al terminar, abre La Ubi para vincular tu GPS.</li>
+ </ol></section></div></div></section>
 <section id="modelos" class="models section"><div class="wrap">
 <div class="kicker"><span></span> Catálogo de mascotas · Xexun</div>
-<div class="section-head"><h2>Localizadores <em>para collar.</em></h2><p>P02, X05 y X12 son los tres modelos documentados por el fabricante para mascotas. Descarga sus fichas o compara sus especificaciones.</p></div>
+<div class="section-head"><h2>Localizadores <em>para collar.</em></h2><p>Compara el peso, la batería y la protección de los tres localizadores Xexun para mascotas.</p></div>
 <div class="cards">
-<article class="card"><div class="device d-p02"><span class="model-tag">XEXUN / P02</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/p02.webp" alt="P02 negro con soporte de silicona azul" width="247" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>P02</h3><span>Precisión GPS</span></div><p>Combina varias redes de satélites. Su luz y su señal sonora te ayudan a encontrar a tu mascota de cerca.</p><div class="chips"><span>1.000 mAh</span><span>45 g</span><span>IP68</span></div><a href="fichas/P02.pdf" class="spec" download><svg class="ico"><use href="#i-file"/></svg>Descargar ficha <small>PDF · EN</small></a></div></article>
-<article class="card"><div class="device d-x05"><span class="model-tag">XEXUN / X05</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x05.webp" alt="Vista lateral del localizador blanco X05 con pasos para el collar" width="389" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X05</h3><span>Seguimiento esencial</span></div><p>El más ligero de los tres. Puede registrar la ubicación solo cuando tu mascota se mueve para ahorrar batería.</p><div class="chips"><span>750 mAh</span><span>40 g</span><span>IP65</span></div><a href="fichas/X05.pdf" class="spec" download><svg class="ico"><use href="#i-file"/></svg>Descargar ficha <small>PDF · EN</small></a></div></article>
-<article class="card"><div class="device d-x12"><span class="model-tag">XEXUN / X12</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x12.webp" alt="Localizador blanco X12 con rejilla circular en la cara superior" width="726" height="655" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X12</h3><span>Actividad y entorno</span></div><p>Distingue el reposo, los paseos y las carreras. También mide la temperatura ambiental alrededor de tu mascota.</p><div class="chips"><span>800 mAh</span><span>≈ 45 g</span><span>IP68</span></div><a href="fichas/X12.pdf" class="spec" download><svg class="ico"><use href="#i-file"/></svg>Descargar ficha <small>PDF · EN</small></a></div></article>
+<article class="card"><div class="device d-p02"><span class="model-tag">XEXUN / P02</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/p02.webp" alt="P02 negro con soporte de silicona azul" width="247" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>P02</h3><span>Precisión GPS</span></div><p>Combina varias redes de satélites. Su luz y su señal sonora te ayudan a encontrar a tu mascota de cerca.</p><div class="chips"><span>1.000 mAh</span><span>45 g</span><span>IP68</span></div></div></article>
+<article class="card"><div class="device d-x05"><span class="model-tag">XEXUN / X05</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x05.webp" alt="Vista lateral del localizador blanco X05 con pasos para el collar" width="389" height="166" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X05</h3><span>Seguimiento esencial</span></div><p>El más ligero de los tres. Puede registrar la ubicación solo cuando tu mascota se mueve para ahorrar batería.</p><div class="chips"><span>750 mAh</span><span>40 g</span><span>IP65</span></div></div></article>
+<article class="card"><div class="device d-x12"><span class="model-tag">XEXUN / X12</span><span class="crosshair" aria-hidden="true">⌖</span><img src="assets/x12.webp" alt="Localizador blanco X12 con rejilla circular en la cara superior" width="726" height="655" loading="lazy"></div><div class="card-info"><div class="card-top"><h3>X12</h3><span>Actividad y entorno</span></div><p>Distingue el reposo, los paseos y las carreras. También mide la temperatura ambiental alrededor de tu mascota.</p><div class="chips"><span>800 mAh</span><span>≈ 45 g</span><span>IP68</span></div></div></article>
 </div>
 <details class="compare" id="comparativa"><summary><span><svg class="ico"><use href="#i-sliders"/></svg>Comparar los tres modelos</span><span class="plus" aria-hidden="true"></span></summary><div class="table-wrap"><table><caption class="sr">Comparación de los modelos GPS Xexun</caption><thead><tr><th scope="col">Características</th><th scope="col">P02</th><th scope="col">X05</th><th scope="col">X12</th></tr></thead><tbody>
 <tr><th scope="row">Precisión declarada*</th><td>&lt; 3 m</td><td>&lt; 10 m</td><td>&lt; 10 m</td></tr><tr><th scope="row">Batería</th><td>1.000 mAh</td><td>750 mAh</td><td>800 mAh</td></tr><tr><th scope="row">Peso</th><td>45 g</td><td>40 g</td><td>≈ 45 g</td></tr><tr><th scope="row">Protección</th><td>IP68</td><td>IP65</td><td>IP68</td></tr><tr><th scope="row">Red móvil</th><td>4G</td><td>4G</td><td>2G / 3G / 4G</td></tr><tr><th scope="row">Tipo de SIM</th><td>Nano SIM</td><td>Nano SIM</td><td>Nano SIM</td></tr><tr><th scope="row">Tiempo de carga</th><td>2 horas</td><td>2 horas</td><td>2 horas</td></tr></tbody></table></div><p class="table-note">* Cifras del fabricante. La precisión depende del entorno donde se encuentre el dispositivo.</p></details>
 </div></section>
-<section id="preguntas" class="faq section"><div class="wrap faq-in"><div><div class="kicker"><span></span> Antes de elegir</div><h2>Preguntas <em>frecuentes.</em></h2></div><div class="faq-list">
+
+<section id="preguntas" class="faq section"><div class="wrap faq-in"><div><div class="kicker"><span></span> Antes de elegir</div><h2>Preguntas <em>frecuentes.</em></h2></div><div class="faq-list"><details><summary>¿Cómo funciona el GPS con una SIM internacional?<span class="plus" aria-hidden="true"></span></summary><p>El GPS calcula una posición y la SIM la transmite por la red móvil. La propuesta de La Ubi contempla una SIM internacional. La cobertura dependerá del plan, de las redes asociadas y del modelo de equipo.</p></details>
+<details><summary>¿Puedo llamar a un equipo?<span class="plus" aria-hidden="true"></span></summary><p>La llamada de voz está prevista para equipos y planes que la admitan. Puedes probar cómo se vería el control en la vista de ejemplo.</p></details>
 <details><summary>¿Qué modelos puedo comparar aquí?<span class="plus" aria-hidden="true"></span></summary><p>El catálogo incluye tres localizadores para collar de Xexun. Las secciones de vehículos, familias y empresas explican posibles usos y criterios de elección. Aún no contamos con fichas de equipos específicos para esas tres categorías.</p></details>
 <details><summary>¿Los modelos para collar necesitan una SIM?<span class="plus" aria-hidden="true"></span></summary><p>Sí. Los tres modelos utilizan una Nano SIM para enviar datos. Antes de elegir un equipo, confirma con tu operador la compatibilidad de red y el plan disponible en tu zona.</p></details>
 <details><summary>¿Qué pasa si un localizador para mascotas pierde la señal?<span class="plus" aria-hidden="true"></span></summary><p>La posición en la plataforma puede quedar desactualizada. Las fichas del P02 y del X05 indican que guardan datos sin conexión y los envían cuando recuperan la red. La ficha del X12 no especifica esa función.</p></details>
 <details><summary>¿Cuánto dura la batería de los modelos para mascotas?<span class="plus" aria-hidden="true"></span></summary><p>El fabricante indica 7 días para el P02 con 8 horas de movimiento diario y 10 días en espera para el X05. Son condiciones distintas. La ficha del X12 no indica autonomía. La frecuencia de seguimiento y la cobertura influyen en el uso real.</p></details>
-<details><summary>¿Dónde veo los recorridos de mi mascota?<span class="plus" aria-hidden="true"></span></summary><p>En la plataforma de seguimiento del proveedor, una vez activado el dispositivo. Esta página te permite explorar las características y comparar modelos. El mapa que ves aquí es una demostración.</p></details>
+
 </div></div></section>
-</main><footer><div class="wrap foot"><a href="#inicio" class="brand" aria-label="Meridiano GPS, volver al inicio"><svg class="logo"><use href="#i-globe"/></svg><span>meridiano</span><b>GPS</b></a><p>GPS para vehículos, familias, empresas y mascotas</p><a class="top-link" href="#inicio">Volver al inicio</a></div></footer>
+
+</main><footer><div class="wrap foot"><a href="#inicio" class="brand" aria-label="La Ubi, volver al inicio"><svg class="logo" aria-hidden="true"><use href="#i-brand"/></svg><span>La Ubi</span></a><p>Demo de La Ubi GPS</p><a class="top-link" href="#inicio">Volver al inicio</a></div></footer>
 </body></html>

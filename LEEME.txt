@@ -1,11 +1,11 @@
-MERIDIANO GPS
+LA UBI GPS
 Landing en español de localización GPS para vehículos, familias, empresas y mascotas. El catálogo con fichas del proveedor abarca los modelos para mascotas Xexun P02, X05 y X12.
 
 Abrir dist/index.html con un navegador. No requiere instalación ni conexión.
 El texto está en dist/index.html, el diseño en dist/estilos.css y el mapa de ejemplo en dist/interacciones.js.
 Las fichas originales están en dist/fichas/. Las fotografías de los modelos se extrajeron de la portada de su propia ficha.
-El mapa muestra cuatro recorridos ficticios. La página no recopila ubicación ni se conecta a dispositivos.
-Meridiano GPS es un nombre de trabajo. No se han añadido precios, un formulario de venta ni datos de contacto comerciales.
+El mapa muestra siete dispositivos con posiciones ficticias. Android e iOS cuentan con guías ilustrativas. La página no recopila ubicación ni se conecta a dispositivos.
+La marca se llama La Ubi. No se han añadido precios, un formulario de venta ni datos de contacto comerciales.
 
 IMAGEN DE LA PRIMERA VERSIÓN
 La escena de paseo es ilustrativa y fue generada con la herramienta integrada ImageGen. Se guardó en dist/assets/paseo.webp.
@@ -13,7 +13,12 @@ La escena de paseo es ilustrativa y fue generada con la herramienta integrada Im
 Instrucción original de generación
 Photorealistic-natural. Ultra wide landscape editorial adventure photograph for the hero of a Spanish pet GPS website. A joyful copper-colored Nova Scotia duck tolling retriever with white-tipped chest, realistic expressive eyes and long soft fur, bounding along a wild grassy path in soft morning sunlight, wearing only a plain olive canvas collar. Dog at three-quarter view coming toward the camera, face clearly seen, mouth relaxed, sun rim on fur. Compose dog entirely within rightmost half, face centered around x=76%, y=43%, keep some headroom above ears. Left half is calm dark out-of-focus green woodland and meadow for white typography that will be added by website designer. Hills rolling into hazy distance, grasses with fine seed heads. Premium outdoor field magazine, candid natural anatomy, tactile film, rich olive and forest greens, soft amber with a little atmospheric haze, sophisticated depth, easy to crop vertically. No writing, no logos, no map pins or overlays, no electronics on the collar. Image only.
 
-PORTADA ACTUAL
+PORTADA ANTERIOR
 La vista del barrio es ilustrativa y fue generada con la herramienta integrada ImageGen. Se guardó en dist/assets/ciudad.webp.
 Instrucción original de generación
 Photorealistic-natural. A panoramic editorial photograph for a location and mobility website, no typography. Semi-aerial oblique view of a leafy Latin American residential neighborhood at warm late-afternoon light. The right two thirds show a broad, gently curving city street with a few ordinary cars driving, pedestrians on sidewalks, a few brick buildings, an urban park and urban hills in the distance. A calm everyday neighborhood, authentic real architecture, sophisticated outdoor editorial photography, natural olive greens with terracotta accents, subtle analog grain, shadows with detail. Frame like a premium atlas cover. Leftmost third dominated by shaded tree canopy, softly receding and dark enough for later white website text. Right half contains most interesting sunlit street and buildings, strong diagonal road as recognizable visual anchor, clean high-contrast lighting, wide 2:1 aspect ratio. No UI, no map graphics, no lettering, no logos, no identifiable faces or readable license plates.
+
+PORTADA DE LA UBI
+La imagen ilustrativa de Bogotá se generó con ImageGen y se guardó en dist/assets/bogota.webp.
+Instrucción original de generación
+Photorealistic 2:1 panoramic editorial photograph of daily mobility in Bogotá, Colombia. A natural candid scene unmistakably inspired by Bogotá, looking east from a broad downtown pedestrian promenade towards the textured green Cerros Orientales, an identifiable steep Monserrate ridge with tiny white summit sanctuary in the distance, Bogotá red brick residential towers, and a red articulated city bus in its own lane in the middle distance. No coast, no lake, no port, no tropical palms. On the right half, full figures of an adult and a school-age child walking a small brown dog on a leash. On the street behind them, a few ordinary cars, a helmeted motorcyclist, and a modest local box delivery truck. Layered city and trees from a slightly elevated street viewpoint, not a drone. Left third shaded street trees, simple dark negative space intended for website typography to be added later; sunny right half visually open with family and skyline clearly legible. Midday Andean light, clear blue sky with light clouds, natural restrained colors, premium crisp documentary photography, candid authentic anatomically correct people, Colombian daily life. No words or letters or logos, no visualizations, no interface overlays, no illustration. Single coherent and realistic scene.
